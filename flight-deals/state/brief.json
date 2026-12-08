@@ -1,24 +1,24 @@
 {
  "date": "2026-12-08",
- "ts": "2026-12-08 13:55 KST",
+ "ts": "2026-12-09 06:52 KST",
  "status": "OK",
- "headline": "볼 것 666건 · 강력특가 1 · 주말여행 3 · CJJ 3 · 신규 41 · 하락 9",
+ "headline": "볼 것 666건 · 강력특가 1 · 주말여행 3 · CJJ 3 · 신규 83 · 하락 12",
  "home": "CJJ",
  "reason": null,
  "degraded": null,
  "holiday_gap": null,
  "counts": {
-  "total": 668,
+  "total": 667,
   "comparable": 666,
   "strong": 1,
-  "deal": 12,
-  "candidate": 80,
-  "weekend": 124,
-  "home": 22,
-  "new": 41,
-  "down": 9,
-  "up": 136,
-  "gone": 59
+  "deal": 15,
+  "candidate": 78,
+  "weekend": 128,
+  "home": 21,
+  "new": 83,
+  "down": 12,
+  "up": 37,
+  "gone": 84
  },
  "source_note": "Travelpayouts 캐시 데이터 · 실시간 확정가 아님",
  "access_note": "실부담가 = 항공권 + CJJ 기준 왕복 교통비 (추정치)",
@@ -50,14 +50,14 @@
    "link": "https://www.aviasales.com/search/CJJ1112CJU13121"
   },
   {
-   "text": "오사카 ICN→KIX · 02-15~02-17 2박 · 236,112원 (실부담 280,112) · 비교 기준가보다 30% 저렴 · 강력 특가  🆕",
+   "text": "오사카 ICN→KIX · 02-15~02-17 2박 · 237,065원 (실부담 281,065) · 비교 기준가보다 31% 저렴 · 강력 특가",
    "tier": "strong",
    "tier_label": "강력 특가",
    "confidence": "높음",
-   "sample": 19,
-   "price": 236112,
+   "sample": 20,
+   "price": 237065,
    "access": 44000,
-   "effective": 280112,
+   "effective": 281065,
    "weekend_trip": false,
    "leave": 3.0,
    "link": "https://www.aviasales.com/search/ICN1502KIX17021"
@@ -91,17 +91,17 @@
    "link": "https://www.aviasales.com/search/CJJ1112CJU13121"
   },
   {
-   "text": "도쿄 ICN→NRT · 01-23~01-25 2박 · 350,705원 (실부담 394,705) · 비교 기준가보다 14% 저렴 · 주말 연차1일  📉-6,783",
+   "text": "도쿄 ICN→NRT · 02-04~02-07 3박 · 334,631원 (실부담 378,631) · 비교 기준가보다 15% 저렴 · 주말 연차1일 · 설날 연휴",
    "tier": "candidate",
    "tier_label": "특가 후보",
    "confidence": "높음",
-   "sample": 12,
-   "price": 350705,
+   "sample": 40,
+   "price": 334631,
    "access": 44000,
-   "effective": 394705,
+   "effective": 378631,
    "weekend_trip": true,
    "leave": 1.0,
-   "link": "https://www.aviasales.com/search/ICN2301NRT25011"
+   "link": "https://www.aviasales.com/search/ICN0402NRT07021"
   }
  ],
  "home_airport": [
