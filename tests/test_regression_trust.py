@@ -137,6 +137,10 @@ d0 = today + datetime.timedelta(days=40)
 d1 = d0 + datetime.timedelta(days=8)
 while d1.weekday() != 6:          # 일요일 현지 출발
     d1 += datetime.timedelta(days=1)
+# 다음 날(월요일)이 공휴일이면 연차가 늘지 않아 시험의 전제가 깨진다 (2026-12-15 에 2027-02-08
+# 설 대체공휴일에 걸려 verify 가 빨갛게 됐다). 평일 월요일이 나올 때까지 한 주씩 민다.
+while str(d1 + datetime.timedelta(days=1)) in S.HOLIDAYS:
+    d1 += datetime.timedelta(days=7)
 def leave(extra):
     v = {"price": 900000, "airline": "LH", "flight_number": "712", "transfers": 1,
          "departure_at": d0.isoformat() + "T13:00:00+09:00",

@@ -15,6 +15,17 @@ def chk(c, m):
 
 FIX = json.load(io.open("tests/fixtures/duffel_zrh.json", encoding="utf-8"))
 
+# ★ 고정 날짜는 그날이 지나면 출발 창(D+3~)에 걸려 전부 버려진다 (2026-12 에 실제로 그랬다).
+#   간격은 그대로 두고 오늘 기준으로 민다. test_cjj_fallback 과 같은 방식.
+import re
+from datetime import date, timedelta
+def _shift_dates(obj, base="2026-11-08", to=None):
+    to = to or date.today() + timedelta(days=30)
+    delta = (to - date.fromisoformat(base)).days
+    mv = lambda m: str(date.fromisoformat(m.group(0)) + timedelta(days=delta))
+    return json.loads(re.sub(r"20\d\d-\d\d-\d\d", mv, json.dumps(obj)))
+FIX = _shift_dates(FIX)
+
 def fresh(payload=None):
     seen = []
     def http(body):
