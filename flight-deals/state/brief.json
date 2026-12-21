@@ -1,30 +1,30 @@
 {
- "date": "2026-12-20",
- "ts": "2026-12-21 04:58 KST",
+ "date": "2026-12-21",
+ "ts": "2026-12-21 10:02 KST",
  "status": "OK",
- "headline": "볼 것 589건 · 강력특가 8 · 주말여행 3 · CJJ 3 · 신규 22 · 하락 3",
+ "headline": "볼 것 570건 · 강력특가 8 · 주말여행 3 · CJJ 3 · 신규 7 · 하락 4",
  "home": "CJJ",
  "reason": null,
  "degraded": null,
  "holiday_gap": "2027-03-01",
  "counts": {
-  "total": 589,
-  "comparable": 589,
+  "total": 570,
+  "comparable": 570,
   "strong": 8,
-  "deal": 20,
-  "candidate": 75,
-  "weekend": 138,
-  "home": 17,
-  "new": 22,
-  "down": 3,
-  "up": 23,
-  "gone": 24
+  "deal": 21,
+  "candidate": 71,
+  "weekend": 135,
+  "home": 16,
+  "new": 7,
+  "down": 4,
+  "up": 27,
+  "gone": 26
  },
  "source_note": "Travelpayouts 캐시 데이터 · 실시간 확정가 아님",
  "access_note": "실부담가 = 항공권 + CJJ 기준 왕복 교통비 (추정치)",
  "top": [
   {
-   "text": "마닐라 ICN→MNL · 02-18~02-21 3박 · 300,586원 (실부담 344,586) · 비교 기준가보다 36% 저렴 · 강력 특가",
+   "text": "마닐라 ICN→MNL · 02-18~02-21 3박 · 300,586원 (실부담 344,586) · 비교 기준가보다 35% 저렴 · 강력 특가",
    "tier": "strong",
    "tier_label": "강력 특가",
    "confidence": "높음",
@@ -37,7 +37,7 @@
    "link": "https://www.aviasales.com/search/ICN1802MNL21021"
   },
   {
-   "text": "마닐라 ICN→MNL · 03-01~03-04 3박 · 308,900원 (실부담 352,900) · 비교 기준가보다 34% 저렴 · 강력 특가 · 삼일절",
+   "text": "마닐라 ICN→MNL · 03-01~03-04 3박 · 308,900원 (실부담 352,900) · 비교 기준가보다 33% 저렴 · 강력 특가 · 삼일절",
    "tier": "strong",
    "tier_label": "강력 특가",
    "confidence": "높음",
@@ -54,7 +54,7 @@
    "tier": "strong",
    "tier_label": "강력 특가",
    "confidence": "높음",
-   "sample": 31,
+   "sample": 32,
    "price": 313337,
    "access": 44000,
    "effective": 357337,
@@ -78,11 +78,11 @@
    "link": "https://www.aviasales.com/search/CJJ0101CJU04011"
   },
   {
-   "text": "삿포로 ICN→CTS · 02-19~02-21 2박 · 469,317원 (실부담 513,317) · 비교 기준가보다 22% 저렴 · 특가 · 주말 연차1일",
+   "text": "삿포로 ICN→CTS · 02-19~02-21 2박 · 469,317원 (실부담 513,317) · 비교 기준가보다 25% 저렴 · 특가 · 주말 연차1일",
    "tier": "deal",
    "tier_label": "특가",
    "confidence": "높음",
-   "sample": 12,
+   "sample": 13,
    "price": 469317,
    "access": 44000,
    "effective": 513317,
@@ -91,17 +91,17 @@
    "link": "https://www.aviasales.com/search/ICN1902CTS21021"
   },
   {
-   "text": "도쿄 GMP→HND · 01-23~01-25 2박 · 520,759원 (실부담 560,759) · 비교 기준가보다 13% 저렴 · 주말 연차1일",
-   "tier": "candidate",
-   "tier_label": "특가 후보",
+   "text": "홍콩 ICN→HKG · 01-29~01-31 2박 · 328,899원 (실부담 372,899) · 비교 기준가보다 21% 저렴 · 특가 · 주말 연차1일",
+   "tier": "deal",
+   "tier_label": "특가",
    "confidence": "높음",
-   "sample": 25,
-   "price": 520759,
-   "access": 40000,
-   "effective": 560759,
+   "sample": 15,
+   "price": 328899,
+   "access": 44000,
+   "effective": 372899,
    "weekend_trip": true,
    "leave": 1.0,
-   "link": "https://www.aviasales.com/search/GMP2301HND25011"
+   "link": "https://www.aviasales.com/search/ICN2901HKG31011"
   }
  ],
  "home_airport": [
@@ -110,7 +110,7 @@
    "tier": "strong",
    "tier_label": "강력 특가",
    "confidence": "높음",
-   "sample": 24,
+   "sample": 25,
    "price": 311756,
    "access": 0,
    "effective": 311756,
@@ -145,46 +145,6 @@
    "link": "https://www.aviasales.com/search/CJJ0503KIX07031"
   }
  ],
- "swiss": [
-  {
-   "text": "제네바 ICN→GVA · 06-01~06-04 3박 · 796,818원 (실부담 840,818) · 비교 기준가보다 22% 저렴 · 특가  🔻추적기간 최저",
-   "tier": "deal",
-   "tier_label": "특가",
-   "confidence": "높음",
-   "sample": 10,
-   "price": 796818,
-   "access": 44000,
-   "effective": 840818,
-   "weekend_trip": false,
-   "leave": 4.0,
-   "link": "https://www.aviasales.com/search/ICN0106GVA04061"
-  },
-  {
-   "text": "제네바 ICN→GVA · 04-01~04-04 3박 · 844,490원 (실부담 888,490) · 비교 기준가보다 18% 저렴",
-   "tier": "candidate",
-   "tier_label": "특가 후보",
-   "confidence": "높음",
-   "sample": 10,
-   "price": 844490,
-   "access": 44000,
-   "effective": 888490,
-   "weekend_trip": false,
-   "leave": 2.0,
-   "link": "https://www.aviasales.com/search/ICN0104GVA04041"
-  },
-  {
-   "text": "제네바 ICN→GVA · 01-01~01-04 3박 · 1,028,664원 (실부담 1,072,664) · 주말 연차1일 · 신정",
-   "tier": "normal",
-   "tier_label": "일반",
-   "confidence": "높음",
-   "sample": 10,
-   "price": 1028664,
-   "access": 44000,
-   "effective": 1072664,
-   "weekend_trip": true,
-   "leave": 1.0,
-   "link": "https://www.aviasales.com/search/ICN0101GVA04011"
-  }
- ],
+ "swiss": [],
  "dashboard": "index.html"
 }
