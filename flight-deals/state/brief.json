@@ -1,47 +1,34 @@
 {
- "date": "2026-12-24",
- "ts": "2026-12-25 06:10 KST",
+ "date": "2026-12-25",
+ "ts": "2026-12-25 11:17 KST",
  "status": "OK",
- "headline": "볼 것 563건 · 강력특가 8 · 주말여행 3 · CJJ 3 · 신규 35 · 하락 120",
+ "headline": "볼 것 562건 · 강력특가 8 · 주말여행 3 · CJJ 3 · 신규 22 · 하락 10",
  "home": "CJJ",
  "reason": null,
  "degraded": null,
  "holiday_gap": "2027-03-01",
  "counts": {
-  "total": 564,
-  "comparable": 563,
+  "total": 563,
+  "comparable": 562,
   "strong": 8,
   "deal": 21,
-  "candidate": 68,
+  "candidate": 74,
   "weekend": 123,
   "home": 17,
-  "new": 35,
-  "down": 120,
-  "up": 31,
-  "gone": 32
+  "new": 22,
+  "down": 10,
+  "up": 30,
+  "gone": 23
  },
  "source_note": "Travelpayouts 캐시 데이터 · 실시간 확정가 아님",
  "access_note": "실부담가 = 항공권 + CJJ 기준 왕복 교통비 (추정치)",
  "top": [
   {
-   "text": "나트랑 CJJ→CXR · 01-02~01-11 9박 · 353,679원 · 비교 기준가보다 31% 저렴 · 강력 특가  📉-638  🔻추적기간 최저",
+   "text": "마닐라 ICN→MNL · 03-04~03-07 3박 · 289,457원 (실부담 333,457) · 비교 기준가보다 34% 저렴 · 강력 특가",
    "tier": "strong",
    "tier_label": "강력 특가",
    "confidence": "높음",
-   "sample": 10,
-   "price": 353679,
-   "access": 0,
-   "effective": 353679,
-   "weekend_trip": false,
-   "leave": 6.0,
-   "link": "https://www.aviasales.com/search/CJJ0201CXR11011"
-  },
-  {
-   "text": "마닐라 ICN→MNL · 03-04~03-07 3박 · 289,457원 (실부담 333,457) · 비교 기준가보다 34% 저렴 · 강력 특가  🆕",
-   "tier": "strong",
-   "tier_label": "강력 특가",
-   "confidence": "높음",
-   "sample": 32,
+   "sample": 33,
    "price": 289457,
    "access": 44000,
    "effective": 333457,
@@ -50,45 +37,45 @@
    "link": "https://www.aviasales.com/search/ICN0403MNL07031"
   },
   {
-   "text": "마닐라 ICN→MNL · 02-18~02-21 3박 · 300,586원 (실부담 344,586) · 비교 기준가보다 32% 저렴 · 강력 특가",
+   "text": "마닐라 ICN→MNL · 02-18~02-21 3박 · 300,586원 (실부담 344,586) · 비교 기준가보다 31% 저렴 · 강력 특가",
    "tier": "strong",
    "tier_label": "강력 특가",
    "confidence": "높음",
-   "sample": 32,
+   "sample": 33,
    "price": 300586,
    "access": 44000,
    "effective": 344586,
    "weekend_trip": false,
    "leave": 2.0,
    "link": "https://www.aviasales.com/search/ICN1802MNL21021"
+  },
+  {
+   "text": "마닐라 ICN→MNL · 03-01~03-04 3박 · 308,900원 (실부담 352,900) · 비교 기준가보다 29% 저렴 · 특가 · 삼일절",
+   "tier": "deal",
+   "tier_label": "특가",
+   "confidence": "높음",
+   "sample": 33,
+   "price": 308900,
+   "access": 44000,
+   "effective": 352900,
+   "weekend_trip": false,
+   "leave": 3.0,
+   "link": "https://www.aviasales.com/search/ICN0103MNL04031"
   }
  ],
  "weekend": [
   {
-   "text": "제주 CJJ→CJU · 01-01~01-04 3박 · 74,285원 · 비교 기준가보다 15% 저렴 · 주말 연차1일 · 신정",
+   "text": "제주 CJJ→CJU · 01-01~01-04 3박 · 74,285원 · 비교 기준가보다 12% 저렴 · 주말 연차1일 · 신정",
    "tier": "candidate",
    "tier_label": "특가 후보",
    "confidence": "높음",
-   "sample": 37,
+   "sample": 36,
    "price": 74285,
    "access": 0,
    "effective": 74285,
    "weekend_trip": true,
    "leave": 1.0,
    "link": "https://www.aviasales.com/search/CJJ0101CJU04011"
-  },
-  {
-   "text": "홍콩 ICN→HKG · 01-29~01-31 2박 · 337,235원 (실부담 381,235) · 비교 기준가보다 19% 저렴 · 주말 연차0일  📉-608",
-   "tier": "candidate",
-   "tier_label": "특가 후보",
-   "confidence": "높음",
-   "sample": 18,
-   "price": 337235,
-   "access": 44000,
-   "effective": 381235,
-   "weekend_trip": true,
-   "leave": 0.0,
-   "link": "https://www.aviasales.com/search/ICN2901HKG31011"
   },
   {
    "text": "삿포로 ICN→CTS · 02-04~02-06 2박 · 407,952원 (실부담 451,952) · 비교 기준가보다 24% 저렴 · 특가 · 주말 연차1일 · 설날 연휴",
@@ -102,35 +89,22 @@
    "weekend_trip": true,
    "leave": 1.0,
    "link": "https://www.aviasales.com/search/ICN0402CTS06021"
+  },
+  {
+   "text": "푸껫 ICN→HKT · 01-09~01-11 2박 · 456,246원 (실부담 500,246) · 비교 기준가보다 17% 저렴 · 주말 연차1일",
+   "tier": "candidate",
+   "tier_label": "특가 후보",
+   "confidence": "높음",
+   "sample": 15,
+   "price": 456246,
+   "access": 44000,
+   "effective": 500246,
+   "weekend_trip": true,
+   "leave": 1.0,
+   "link": "https://www.aviasales.com/search/ICN0901HKT11011"
   }
  ],
  "home_airport": [
-  {
-   "text": "나트랑 CJJ→CXR · 01-02~01-11 9박 · 353,679원 · 비교 기준가보다 31% 저렴 · 강력 특가  📉-638  🔻추적기간 최저",
-   "tier": "strong",
-   "tier_label": "강력 특가",
-   "confidence": "높음",
-   "sample": 10,
-   "price": 353679,
-   "access": 0,
-   "effective": 353679,
-   "weekend_trip": false,
-   "leave": 6.0,
-   "link": "https://www.aviasales.com/search/CJJ0201CXR11011"
-  },
-  {
-   "text": "오사카 CJJ→KIX · 02-09~02-11 2박 · 279,334원 · 비교 기준가보다 27% 저렴 · 특가  📉-504",
-   "tier": "deal",
-   "tier_label": "특가",
-   "confidence": "높음",
-   "sample": 13,
-   "price": 279334,
-   "access": 0,
-   "effective": 279334,
-   "weekend_trip": false,
-   "leave": 3.0,
-   "link": "https://www.aviasales.com/search/CJJ0902KIX11021"
-  },
   {
    "text": "오사카 CJJ→KIX · 03-13~03-16 3박 · 311,756원 · 비교 기준가보다 30% 저렴 · 강력 특가",
    "tier": "strong",
@@ -143,6 +117,32 @@
    "weekend_trip": false,
    "leave": 2.0,
    "link": "https://www.aviasales.com/search/CJJ1303KIX16031"
+  },
+  {
+   "text": "오사카 CJJ→KIX · 02-09~02-11 2박 · 279,698원 · 비교 기준가보다 27% 저렴 · 특가",
+   "tier": "deal",
+   "tier_label": "특가",
+   "confidence": "높음",
+   "sample": 13,
+   "price": 279698,
+   "access": 0,
+   "effective": 279698,
+   "weekend_trip": false,
+   "leave": 3.0,
+   "link": "https://www.aviasales.com/search/CJJ0902KIX11021"
+  },
+  {
+   "text": "제주 CJJ→CJU · 01-01~01-04 3박 · 74,285원 · 비교 기준가보다 12% 저렴 · 주말 연차1일 · 신정",
+   "tier": "candidate",
+   "tier_label": "특가 후보",
+   "confidence": "높음",
+   "sample": 36,
+   "price": 74285,
+   "access": 0,
+   "effective": 74285,
+   "weekend_trip": true,
+   "leave": 1.0,
+   "link": "https://www.aviasales.com/search/CJJ0101CJU04011"
   }
  ],
  "swiss": [
