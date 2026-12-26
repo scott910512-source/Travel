@@ -1,24 +1,24 @@
 {
- "date": "2026-12-25",
- "ts": "2026-12-26 06:13 KST",
+ "date": "2026-12-26",
+ "ts": "2026-12-26 11:08 KST",
  "status": "OK",
- "headline": "볼 것 553건 · 강력특가 7 · 주말여행 3 · CJJ 3 · 신규 27 · 하락 3",
+ "headline": "볼 것 534건 · 강력특가 9 · 주말여행 3 · CJJ 3 · 신규 13 · 하락 6",
  "home": "CJJ",
  "reason": null,
  "degraded": null,
  "holiday_gap": "2027-03-01",
  "counts": {
-  "total": 554,
-  "comparable": 553,
-  "strong": 7,
-  "deal": 22,
-  "candidate": 79,
-  "weekend": 122,
+  "total": 535,
+  "comparable": 534,
+  "strong": 9,
+  "deal": 20,
+  "candidate": 75,
+  "weekend": 124,
   "home": 15,
-  "new": 27,
-  "down": 3,
+  "new": 13,
+  "down": 6,
   "up": 55,
-  "gone": 20
+  "gone": 32
  },
  "source_note": "Travelpayouts 캐시 데이터 · 실시간 확정가 아님",
  "access_note": "실부담가 = 항공권 + CJJ 기준 왕복 교통비 (추정치)",
@@ -37,19 +37,6 @@
    "link": "https://www.aviasales.com/search/ICN0403MNL07031"
   },
   {
-   "text": "마닐라 ICN→MNL · 01-31~02-05 5박 · 315,788원 (실부담 359,788) · 비교 기준가보다 35% 저렴 · 강력 특가 · 설날 연휴  🆕",
-   "tier": "strong",
-   "tier_label": "강력 특가",
-   "confidence": "높음",
-   "sample": 30,
-   "price": 315788,
-   "access": 44000,
-   "effective": 359788,
-   "weekend_trip": false,
-   "leave": 4.0,
-   "link": "https://www.aviasales.com/search/ICN3101MNL05021"
-  },
-  {
    "text": "마닐라 ICN→MNL · 02-18~02-21 3박 · 300,586원 (실부담 344,586) · 비교 기준가보다 32% 저렴 · 강력 특가",
    "tier": "strong",
    "tier_label": "강력 특가",
@@ -61,21 +48,47 @@
    "weekend_trip": false,
    "leave": 2.0,
    "link": "https://www.aviasales.com/search/ICN1802MNL21021"
+  },
+  {
+   "text": "타이베이 ICN→TPE · 03-11~03-13 2박 · 242,763원 (실부담 286,763) · 비교 기준가보다 31% 저렴 · 강력 특가 · 주말 연차1일  🆕",
+   "tier": "strong",
+   "tier_label": "강력 특가",
+   "confidence": "높음",
+   "sample": 21,
+   "price": 242763,
+   "access": 44000,
+   "effective": 286763,
+   "weekend_trip": true,
+   "leave": 1.0,
+   "link": "https://www.aviasales.com/search/ICN1103TPE13031"
   }
  ],
  "weekend": [
   {
-   "text": "도쿄 GMP→HND · 01-09~01-11 2박 · 508,465원 (실부담 548,465) · 비교 기준가보다 11% 저렴 · 주말 연차1일  📉-5,816",
+   "text": "타이베이 ICN→TPE · 03-11~03-13 2박 · 242,763원 (실부담 286,763) · 비교 기준가보다 31% 저렴 · 강력 특가 · 주말 연차1일  🆕",
+   "tier": "strong",
+   "tier_label": "강력 특가",
+   "confidence": "높음",
+   "sample": 21,
+   "price": 242763,
+   "access": 44000,
+   "effective": 286763,
+   "weekend_trip": true,
+   "leave": 1.0,
+   "link": "https://www.aviasales.com/search/ICN1103TPE13031"
+  },
+  {
+   "text": "제주 CJJ→CJU · 01-01~01-04 3박 · 73,449원 · 비교 기준가보다 10% 저렴 · 주말 연차1일 · 신정  📉-836",
    "tier": "candidate",
    "tier_label": "특가 후보",
    "confidence": "높음",
-   "sample": 32,
-   "price": 508465,
-   "access": 40000,
-   "effective": 548465,
+   "sample": 34,
+   "price": 73449,
+   "access": 0,
+   "effective": 73449,
    "weekend_trip": true,
    "leave": 1.0,
-   "link": "https://www.aviasales.com/search/GMP0901HND11011"
+   "link": "https://www.aviasales.com/search/CJJ0101CJU04011"
   },
   {
    "text": "삿포로 ICN→CTS · 02-04~02-06 2박 · 407,952원 (실부담 451,952) · 비교 기준가보다 24% 저렴 · 특가 · 주말 연차1일 · 설날 연휴",
@@ -89,19 +102,6 @@
    "weekend_trip": true,
    "leave": 1.0,
    "link": "https://www.aviasales.com/search/ICN0402CTS06021"
-  },
-  {
-   "text": "도쿄 GMP→HND · 01-01~01-03 2박 · 496,169원 (실부담 536,169) · 비교 기준가보다 13% 저렴 · 주말 연차0일 · 신정",
-   "tier": "candidate",
-   "tier_label": "특가 후보",
-   "confidence": "높음",
-   "sample": 32,
-   "price": 496169,
-   "access": 40000,
-   "effective": 536169,
-   "weekend_trip": true,
-   "leave": 0.0,
-   "link": "https://www.aviasales.com/search/GMP0101HND03011"
   }
  ],
  "home_airport": [
@@ -119,14 +119,14 @@
    "link": "https://www.aviasales.com/search/CJJ1303KIX16031"
   },
   {
-   "text": "제주 CJJ→CJU · 01-01~01-04 3박 · 74,285원 · 비교 기준가보다 9% 저렴 · 주말 연차1일 · 신정",
-   "tier": "normal",
-   "tier_label": "일반",
+   "text": "제주 CJJ→CJU · 01-01~01-04 3박 · 73,449원 · 비교 기준가보다 10% 저렴 · 주말 연차1일 · 신정  📉-836",
+   "tier": "candidate",
+   "tier_label": "특가 후보",
    "confidence": "높음",
    "sample": 34,
-   "price": 74285,
+   "price": 73449,
    "access": 0,
-   "effective": 74285,
+   "effective": 73449,
    "weekend_trip": true,
    "leave": 1.0,
    "link": "https://www.aviasales.com/search/CJJ0101CJU04011"
